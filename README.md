@@ -58,8 +58,4 @@ Estou sempre buscando aprender novas tecnologias e aprimorar minhas habilidades 
 </div>
 <br>
 
-<h2 align="center">📊 Linguagens dos meus repositórios</h2>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alveslaine" alt="Linguagens mais utilizadas">
-</p>
 
